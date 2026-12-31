@@ -7,7 +7,7 @@
   </a>
 </p>
 
-Carbonide is a desktop app that draws your Next.js project as a map. See what your coding agents change and what it touches, before it reaches your files. It works with Claude, Codex and Cursor, and it is open source.
+Carbonide is a visual development environment for working with coding agents. It draws your project as a map, so you see what they change before it reaches your files. It works with Claude, Codex and Cursor, and it is open source.
 
 - [**carbonide-app**](https://github.com/carbon-ide/carbonide-app) is the app. Start here.
 - [**carbonide-web**](https://github.com/carbon-ide/carbonide-web) is the website, [carbonide.dev](https://carbonide.dev).
